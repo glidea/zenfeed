@@ -1,5 +1,16 @@
 ---
 
+<a href="https://metaso.cn/minimax-h3/?s=glidea">
+  <img src="docs/images/metaso-sponsor.jpg" width="400" alt="秘塔科技 MetaSota">
+</a>
+
+视频生成 API｜秘塔科技  
+【MiniMax H3】视频生成1分钱一秒，我们准备了8000张GPU支撑服务：  
+768P 低至0.01元/秒，1080P 低至0.016元/秒。  
+支持直出30秒视频、API 兼容 OpenAI 协议、ComfyUI，比本地部署还便宜。  
+【HappyWan】限时折扣：5.8折！  
+🎁 通过 [glidea专属链接注册](https://metaso.cn/minimax-h3/?s=glidea)，即可领取赠送额度及专属优惠。
+
 <img width="400" height="200" alt="33f1d0d49cce103272da3821f66a2820" src="https://github.com/user-attachments/assets/fd909546-1544-4b7d-a7c1-67244d729e4f" />
 
 本项目由 [code0.ai](https://code0.ai?source=claudeworkerproxy) 赞助 —— 一站接入 gpt-image / Gemini / Claude 等主流 AI 模型，稳定不掉线，按量计费即充即用，专为 AI 创作者打造。注册后联系客服可免费领取测试额度，支持企业对接及开票。
